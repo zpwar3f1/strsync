@@ -71,9 +71,18 @@ strsync/
     test_compute.py
 ```
 
-## Run the demo
+## Quick start (one click)
+
+- **Windows**: double-click `start.bat`
+- **Mac / Linux**: `chmod +x start.sh && ./start.sh`
+
+Creates a virtual env, installs deps, generates 12 mock iCal feeds, runs the sync.
+
+## Manual run
 
 ```powershell
+python -m pip install -r requirements.txt
+python scripts\seed_data.py
 python scripts\run_sync.py
 ```
 
