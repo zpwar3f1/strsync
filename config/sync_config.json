@@ -1,0 +1,7 @@
+{
+  "horizon_months": 3,
+  "timezone": "America/New_York",
+  "schedule_cron": "0 6 * * *",
+  "log_retention_days": 30,
+  "alert_on_double_booked": true
+}

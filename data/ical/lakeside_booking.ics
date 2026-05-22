@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//booking.com//STRSync Mock Feed//EN
+X-WR-CALNAME:Lakeside Cabin - booking.com
+BEGIN:VEVENT
+UID:booking.com-Lakeside_Cabin-0@example.com
+DTSTAMP:20260522T011430Z
+DTSTART;VALUE=DATE:20260721
+DTEND;VALUE=DATE:20260728
+SUMMARY:Booking.com: week
+END:VEVENT
+END:VCALENDAR

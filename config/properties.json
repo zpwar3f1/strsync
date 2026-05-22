@@ -1,0 +1,40 @@
+{
+  "properties": [
+    {
+      "name": "Beachside Cottage",
+      "notion_page_id": "p_beachside_001",
+      "ical_feeds": [
+        {"platform": "airbnb",       "file": "beachside_airbnb.ics"},
+        {"platform": "vrbo",         "file": "beachside_vrbo.ics"},
+        {"platform": "booking.com",  "file": "beachside_booking.ics"}
+      ]
+    },
+    {
+      "name": "Downtown Loft",
+      "notion_page_id": "p_downtown_002",
+      "ical_feeds": [
+        {"platform": "airbnb",       "file": "downtown_airbnb.ics"},
+        {"platform": "vrbo",         "file": "downtown_vrbo.ics"},
+        {"platform": "booking.com",  "file": "downtown_booking.ics"}
+      ]
+    },
+    {
+      "name": "Mountain Chalet",
+      "notion_page_id": "p_mountain_003",
+      "ical_feeds": [
+        {"platform": "airbnb",       "file": "mountain_airbnb.ics"},
+        {"platform": "vrbo",         "file": "mountain_vrbo.ics"},
+        {"platform": "booking.com",  "file": "mountain_booking.ics"}
+      ]
+    },
+    {
+      "name": "Lakeside Cabin",
+      "notion_page_id": "p_lakeside_004",
+      "ical_feeds": [
+        {"platform": "airbnb",       "file": "lakeside_airbnb.ics"},
+        {"platform": "vrbo",         "file": "lakeside_vrbo.ics"},
+        {"platform": "booking.com",  "file": "lakeside_booking.ics"}
+      ]
+    }
+  ]
+}
